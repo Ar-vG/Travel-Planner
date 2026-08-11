@@ -68,7 +68,7 @@ The email includes your complete travel plan with all details, making it easy to
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/sumanentc/travel-planner.git
+   git clone https://github.com/Ar-vG/Travel-Planner.git
    cd travel-planner
    ```
 
@@ -241,16 +241,9 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 - Powered by [LangGraph](https://langchain-ai.github.io/langgraph/) for agent orchestration
 - Uses [LangChain](https://www.langchain.com/) for LLM integration
 
-## 📞 Support
-
-For questions, issues, or feature requests, please:
-
-- Open an issue on GitHub
-- Check the [documentation](CHAT_HISTORY_SETUP.md)
-- Review existing issues and discussions
 
 ---
 
-**Made with ❤️ by Suman Das**
+**Made with ❤️ by Arav Gupta**
 
 *Simplifying travel planning, one journey at a time.*
