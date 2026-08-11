@@ -1,12 +1,12 @@
-# 🌍 RoamWise
+# 🌍 TravelBud
 
-![RoamWise](images/roamWise.jpg)
+![TravelBud](images/roamWise.jpg)
 
-**RoamWise** is an intelligent travel planning application designed to enhance your exploration and make your journeys more seamless. Unlock the full potential of your travels with personalized recommendations, comprehensive itineraries, and convenient travel management tools powered by AI.
+**TravelBud** is an intelligent travel planning application designed to enhance your exploration and make your journeys more seamless. Unlock the full potential of your travels with personalized recommendations, comprehensive itineraries, and convenient travel management tools powered by AI.
 
 ## 📖 Overview
 
-Discover new destinations and hidden gems tailored to your preferences, interests, and travel style. RoamWise combines advanced algorithms with curated travel content to offer personalized recommendations that suit your individual tastes. Whether you're an adventure seeker, a food enthusiast, a history buff, or simply looking to unwind, RoamWise ensures your travel experiences align with your desires.
+Discover new destinations and hidden gems tailored to your preferences, interests, and travel style. TravelBud combines advanced algorithms with curated travel content to offer personalized recommendations that suit your individual tastes. Whether you're an adventure seeker, a food enthusiast, a history buff, or simply looking to unwind, TravelBud ensures your travel experiences align with your desires.
 
 ## ✨ Key Features
 
@@ -22,7 +22,7 @@ Discover new destinations and hidden gems tailored to your preferences, interest
 
 ## 🏗️ Architecture
 
-RoamWise is built using a modern, **agentic AI architecture** with **human-in-the-loop** design, powered by:
+TravelBud is built using a modern, **agentic AI architecture** with **human-in-the-loop** design, powered by:
 
 - **[OpenAI](https://openai.com/)**: Uses OpenAI's GPT models for intelligent travel planning and recommendations
 - **[Chainlit](https://chainlit.io/)**: Interactive chat interface for seamless user experience
@@ -31,7 +31,7 @@ RoamWise is built using a modern, **agentic AI architecture** with **human-in-th
 
 ### Agentic Workflow with Human-in-the-Loop
 
-RoamWise uses a sophisticated multi-agent system where specialized AI agents collaborate to plan your trip, while **you remain in control** at every step:
+TravelBud uses a sophisticated multi-agent system where specialized AI agents collaborate to plan your trip, while **you remain in control** at every step:
 
 1. **Validator Agent**: Classifies user intent (travel, chit-chat, out-of-context) and handles follow-up questions
 2. **Query Analyzer**: Extracts query type, trip type, and trip purpose
