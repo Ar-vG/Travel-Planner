@@ -60,7 +60,7 @@ The email includes your complete travel plan with all details, making it easy to
 ### Prerequisites
 
 - **Python 3.12** or higher
-- **[uv](https://github.com/Ar-vG/uv)** package manager
+- **[uv](https://github.com/astral-sh/uv.git)** package manager
 - **API Keys**: You must configure all required API keys before running the application (see `.env.sample` for the complete list)
 
 ### Installation
