@@ -1,6 +1,6 @@
 # 🌍 TravelBud
 
-![TravelBud](images/roamWise.jpg)
+![TravelBud]
 
 **TravelBud** is an intelligent travel planning application designed to enhance your exploration and make your journeys more seamless. Unlock the full potential of your travels with personalized recommendations, comprehensive itineraries, and convenient travel management tools powered by AI.
 
@@ -61,7 +61,7 @@ The email includes your complete travel plan with all details, making it easy to
 ### Prerequisites
 
 - **Python 3.12** or higher
-- **[uv](https://github.com/astral-sh/uv)** package manager
+- **[uv](https://github.com/Ar-vG/uv)** package manager
 - **API Keys**: You must configure all required API keys before running the application (see `.env.sample` for the complete list)
 
 ### Installation
