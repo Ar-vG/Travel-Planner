@@ -1,6 +1,6 @@
 # Chat History Setup with SQLite
 
-This document explains the chat history persistence setup for the RoamWise Chainlit application.
+This document explains the chat history persistence setup for the TravelBud Chainlit application.
 
 ## Overview
 
