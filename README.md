@@ -1,6 +1,5 @@
 # 🌍 TravelBud
 
-![TravelBud]
 
 **TravelBud** is an intelligent travel planning application designed to enhance your exploration and make your journeys more seamless. Unlock the full potential of your travels with personalized recommendations, comprehensive itineraries, and convenient travel management tools powered by AI.
 
