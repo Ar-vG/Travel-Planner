@@ -68,7 +68,7 @@ The email includes your complete travel plan with all details, making it easy to
 1. **Clone the repository**
    ```bash
    git clone https://github.com/Ar-vG/Travel-Buddy.git
-   cd travel-planner
+   cd Travel-Buddy
    ```
 
 2. **Install dependencies using uv**
